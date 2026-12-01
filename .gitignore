@@ -1,0 +1,6 @@
+secrets.h
+build/
+.DS_Store
+__pycache__/
+*.pyc
+*.step.glb
